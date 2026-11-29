@@ -1,8 +1,8 @@
 cask "lightning" do
   arch arm: "aarch64"
 
-  version "0.1.0"
-  sha256 "c84b80083b2a372cf34fff2a45fe202073b02ff8c9e291931f99c905810661dc"
+  version "0.1.1"
+  sha256 "2413c4629a471d6a8265ed0056b2b2bd96fdb97625ba6444477d01823a304436"
 
   url "https://github.com/xuwenbolan/Lightning/releases/download/v#{version}/Lightning_#{version}_#{arch}.dmg"
   name "Lightning"
