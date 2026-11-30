@@ -1,8 +1,8 @@
 cask "lightning" do
   arch arm: "aarch64"
 
-  version "0.1.1"
-  sha256 "2413c4629a471d6a8265ed0056b2b2bd96fdb97625ba6444477d01823a304436"
+  version "0.2.0"
+  sha256 "a513be547d72d80c56d41921496b421c9102f5da02ac12f88c53eaf36b0d5631"
 
   url "https://github.com/xuwenbolan/Lightning/releases/download/v#{version}/Lightning_#{version}_#{arch}.dmg"
   name "Lightning"
@@ -14,6 +14,8 @@ cask "lightning" do
   auto_updates true
   depends_on arch: :arm64
   # A bare release name is a minimum; the string form ">= :ventura" is deprecated in Homebrew.
+  # Homebrew names releases only: the app needs 13.3 (Safari 16.4's WebKit), which macOS
+  # itself enforces from the app's LSMinimumSystemVersion.
   depends_on macos: :ventura
 
   app "Lightning.app"
